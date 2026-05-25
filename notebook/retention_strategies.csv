@@ -1,0 +1,6 @@
+Cluster,Segment,Churn Rate %,Avg Monthly Rev,Revenue at Risk $,Retention Action
+0,Established At-Risk,52.0,74.463,10280.15,Proactive outreach + contract upgrade offer + service bundle discount
+1,Stable Budget,11.3,26.5,1118.098,Periodic check-in + gradual upsell to additional services
+2,Established At-Risk,69.2,81.628,16327.126,Proactive outreach + contract upgrade offer + service bundle discount
+3,Loyal Premium,21.3,89.395,6861.589,Annual contract renewal incentive + VIP loyalty reward
+4,New Struggling,71.8,47.098,7450.08,Onboarding call within 7 days + first month discount + service trial
