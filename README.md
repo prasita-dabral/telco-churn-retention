@@ -20,6 +20,7 @@ early enables targeted retention before they leave.
 
 ## Project Structure
 
+```text
 ├── app/                  # FastAPI application
 │   ├── main.py           # API endpoints
 │   ├── model.py          # Pipeline loader and scoring logic
@@ -32,6 +33,7 @@ early enables targeted retention before they leave.
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
 
 ---
 
